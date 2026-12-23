@@ -1,0 +1,26 @@
+{
+  "name": "redact-bank-statement-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit bank statement PDFs for unredacted account numbers, ABA routing numbers, SSNs, cosmetic overlay boxes, hidden /Info or XMP /Metadata, and multi-%%EOF history before sharing with lenders or counsel.",
+  "type": "module",
+  "bin": {
+    "redact-bank-statement-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "redaction",
+    "bank-statement",
+    "pii",
+    "privacy",
+    "security",
+    "audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "author": "PDFFields <ezra@pdffields.com>",
+  "homepage": "https://www.pdffields.com/redact-bank-statement-pdf"
+}
